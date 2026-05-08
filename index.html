@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acervo Aberto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">Acervo<br><span>Aberto</span></div>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#acervo">Publicações</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#publicar">Publicar</a>
+    </nav>
+  </aside>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Biblioteca digital gratuita</p>
+        <h1>Produções abertas para circular conhecimento.</h1>
+        <p class="lead">Um espaço para reunir livros, artigos, capítulos, relatórios e materiais produzidos por pesquisadoras, orientadoras, integrantes e parceiras/os do grupo.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#acervo">Explorar acervo</a>
+          <a class="btn secondary" href="#publicar">Enviar publicação</a>
+        </div>
+      </div>
+      <div class="bookshelf" aria-hidden="true">
+        <div class="book b1"></div><div class="book b2"></div><div class="book b3"></div><div class="book b4"></div><div class="book b5"></div>
+      </div>
+    </section>
+
+    <section class="stats" id="sobre">
+      <article><strong id="totalPublicacoes">0</strong><span>publicações</span></article>
+      <article><strong id="totalLivros">0</strong><span>livros</span></article>
+      <article><strong id="totalTemas">0</strong><span>temas</span></article>
+    </section>
+
+    <section id="acervo" class="collection">
+      <div class="section-heading">
+        <p class="eyebrow">Catálogo</p>
+        <h2>Publicações disponíveis</h2>
+      </div>
+
+      <div class="tools">
+        <input id="searchInput" type="search" placeholder="Buscar por título, autoria, tema ou ano..." />
+        <select id="typeFilter">
+          <option value="todos">Todos os tipos</option>
+        </select>
+      </div>
+
+      <div id="tagFilters" class="tags"></div>
+      <div id="cards" class="cards"></div>
+    </section>
+
+    <section id="publicar" class="submit-box">
+      <div>
+        <p class="eyebrow">Contribuições</p>
+        <h2>Quer incluir um texto?</h2>
+        <p>Envie o PDF, título, autoria, ano, resumo, palavras-chave e uma imagem de capa. Todos os materiais do acervo são gratuitos e de livre acesso.</p>
+      </div>
+      <a class="btn primary" href="mailto:seuemail@exemplo.com?subject=Submissão para o Acervo Aberto">Enviar por e-mail</a>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
